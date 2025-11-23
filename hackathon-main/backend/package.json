@@ -1,0 +1,48 @@
+{
+  "name": "subscription-management-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Subscription Management System Backend for LUMEN Quest 2.0",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "seed": "node src/utils/dataLoader.js",
+  },
+  "keywords": [
+    "subscription",
+    "management",
+    "nodejs",
+    "express",
+    "mongodb",
+    "api"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.12.1",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "express-rate-limit": "^7.1.0",
+    "express-validator": "^7.0.1",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.29.4",
+    "mongoose": "^8.18.1",
+    "node-cron": "^3.0.2",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "globals": "^16.4.0",
+    "nodemon": "^3.1.10",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  }
+}
+
